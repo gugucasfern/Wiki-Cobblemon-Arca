@@ -36,4 +36,4 @@ Mantenha o arquivo `.zip` intacto para importá-lo no Prism Launcher.
 
 Capturas de tela dos colaboradores do Prism Launcher, disponíveis no [site oficial](https://prismlauncher.org/) e na [documentação de importação](https://prismlauncher.org/wiki/help-pages/Zip-import/). Clique nas imagens para ampliar.
 
-Link do Prism launcher ladrão: [Tio do Vein](https://drive.google.com/file/d/1J13UE0RvnY1H8m1GjAq9-3mR5QuhRMaT/view?usp=sharing)
+Link do Prism launcher ladrão: [Tio do Vein](https://github.com/Diegiwg/PrismLauncher-Cracked)

@@ -23,7 +23,7 @@ Se precisar instalar manualmente, escolha o **Java 21**, que é a versão usada 
 
 ## Importar o modpack da Arca
 
-[Baixar a instância da Arca no Google Drive](https://drive.google.com/file/d/1J13UE0RvnY1H8m1GjAq9-3mR5QuhRMaT/view?usp=sharing)
+[Baixar a instância da Arca no Google Drive](https://drive.google.com/file/d/19qaCOXnD_Nc7oBmsOxyxWpnY1-bKCaBm/view?usp=sharing)
 
 Mantenha o arquivo `.zip` intacto para importá-lo no Prism Launcher.
 

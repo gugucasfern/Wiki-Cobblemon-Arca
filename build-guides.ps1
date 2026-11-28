@@ -7,7 +7,8 @@ $guideLinks = @(
     @{ File = 'level-cap'; Label = 'Level cap e evoluções' },
     @{ File = 'dimensoes'; Label = 'Dimensões' },
     @{ File = 'mods-exclusivos'; Label = 'Mods exclusivos do pack' },
-    @{ File = 'skinrestorer'; Label = 'SkinRestorer' }
+    @{ File = 'skinrestorer'; Label = 'SkinRestorer' },
+    @{ File = 'roupas-pokemon'; Label = 'Roupas de Pokémon' }
 )
 
 function Convert-InlineMarkdown([string] $Text) {

@@ -62,3 +62,26 @@ html { scroll-padding-top: 68px; }
   border: 1px solid var(--line);
   border-radius: 8px;
 }
+
+.guide-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 24px;
+  font-size: .93em;
+}
+
+.guide-table th,
+.guide-table td {
+  padding: 8px clamp(6px, 1.4vw, 12px);
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.guide-table th {
+  background: var(--panel2);
+}
+
+.guide-table tbody tr:nth-child(even) {
+  background: var(--panel);
+}

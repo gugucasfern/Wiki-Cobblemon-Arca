@@ -3,6 +3,7 @@ $guidesPath = Join-Path $PSScriptRoot 'guias'
 $guideLinks = @(
     @{ File = 'prism-launcher'; Label = 'Tutorial de instalação do modpack' },
     @{ File = 'primeiros-passos'; Label = 'Primeiros passos' },
+    @{ File = 'atalhos'; Label = 'Atalhos' },
     @{ File = 'serie-arca'; Label = 'Série Arca e ginásios' },
     @{ File = 'level-cap'; Label = 'Level cap e evoluções' },
     @{ File = 'dimensoes'; Label = 'Dimensões' },
@@ -21,13 +22,38 @@ function Convert-InlineMarkdown([string] $Text) {
 foreach ($guide in $guideLinks) {
     $markdownPath = Join-Path $guidesPath ($guide.File + '.md')
     $htmlPath = Join-Path $guidesPath ($guide.File + '.html')
-    $lines = Get-Content -LiteralPath $markdownPath -Encoding utf8
+    $lines = @(Get-Content -LiteralPath $markdownPath -Encoding utf8)
     $title = ($lines | Where-Object { $_ -match '^# ' } | Select-Object -First 1) -replace '^# ', ''
     $body = [System.Collections.Generic.List[string]]::new()
     $inList = $false
 
-    foreach ($line in $lines) {
+    for ($lineIndex = 0; $lineIndex -lt $lines.Count; $lineIndex++) {
+        $line = $lines[$lineIndex]
         if ($line -match '^# ') { continue }
+        if ($line -match '^\s*\|.+\|\s*$' -and
+            $lineIndex + 1 -lt $lines.Count -and
+            $lines[$lineIndex + 1] -match '^\s*\|(?:\s*:?-{3,}:?\s*\|)+\s*$') {
+            if ($inList) { $body.Add('</ul>'); $inList = $false }
+            $headings = $line.Trim().Trim('|') -split '\|'
+            $body.Add('<table class="guide-table"><thead><tr>')
+            foreach ($heading in $headings) {
+                $body.Add('<th scope="col">' + (Convert-InlineMarkdown $heading.Trim()) + '</th>')
+            }
+            $body.Add('</tr></thead><tbody>')
+            $lineIndex++ # Pula a linha separadora da tabela.
+            while ($lineIndex + 1 -lt $lines.Count -and $lines[$lineIndex + 1] -match '^\s*\|.*\|\s*$') {
+                $lineIndex++
+                $cells = $lines[$lineIndex].Trim().Trim('|') -split '\|'
+                $body.Add('<tr>')
+                for ($column = 0; $column -lt $headings.Count; $column++) {
+                    $cell = if ($column -lt $cells.Count) { $cells[$column].Trim() } else { '' }
+                    $body.Add('<td>' + (Convert-InlineMarkdown $cell) + '</td>')
+                }
+                $body.Add('</tr>')
+            }
+            $body.Add('</tbody></table>')
+            continue
+        }
         if ($line -match '^## (.+)$') {
             if ($inList) { $body.Add('</ul>'); $inList = $false }
             $body.Add('<h2>' + $Matches[1] + '</h2>')

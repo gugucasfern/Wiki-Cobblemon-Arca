@@ -1,6 +1,12 @@
-# Mods exclusivos do pack
+# Mods
 
 Esta lista reúne os mods customizados e addons informados para o pack Arca. As descrições resumem o efeito esperado para quem joga; configurações do servidor podem alterar alguns comportamentos.
+
+## Mods novos
+
+- **Cobblemon QoL Suite** — melhora o PC com busca, filtros e seleção de vários Pokémon de uma vez. Também exibe detalhes como IVs, EVs e habilidades.
+- **Cobblemon Trainers Backpack** — adiciona melhorias ao Sophisticated Backpacks para acessar o PC, curar a equipe e cozinhar direto da mochila.
+- **Cobblemon Repel** — adiciona os blocos Repel, Super Repel e Max Repel, que impedem o surgimento de Pokémon perto de onde são colocados, com alcances diferentes.
 
 ## Mods customizados da Arca
 

@@ -7,7 +7,7 @@ $guideLinks = @(
     @{ File = 'serie-arca'; Label = 'Série Arca e ginásios' },
     @{ File = 'level-cap'; Label = 'Level cap e evoluções' },
     @{ File = 'dimensoes'; Label = 'Dimensões' },
-    @{ File = 'mods-exclusivos'; Label = 'Mods exclusivos do pack' },
+    @{ File = 'mods-exclusivos'; Label = 'Mods' },
     @{ File = 'skinrestorer'; Label = 'SkinRestorer' },
     @{ File = 'roupas-pokemon'; Label = 'Roupas de Pokémon' }
 )

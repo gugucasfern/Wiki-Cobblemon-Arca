@@ -10,4 +10,4 @@ O Nether não estará disponível desde o início da jornada. Seu acesso acompan
 
 O End também começa bloqueado e será liberado conforme o avanço da progressão do level cap. A data ou o nível exato de liberação de cada dimensão ainda não foi definida.
 
-[Próximo: Mods exclusivos do pack](mods-exclusivos.html)
+[Próximo: Mods](mods-exclusivos.html)

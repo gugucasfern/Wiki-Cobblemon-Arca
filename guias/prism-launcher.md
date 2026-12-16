@@ -21,9 +21,18 @@ Se precisar instalar manualmente, escolha o **Java 21**, que é a versão usada 
 
 ![Janela principal do Prism Launcher com Adicionar instância no canto superior esquerdo e Contas no canto superior direito.](../assets/prism/prism-janela.png)
 
+## ⚠️ Aviso e backup antes de atualizar
+
+A nova versão vem sem seus mapas, waypoints e cache de terreno. Para manter esses dados, abra a pasta da **instância antiga** pelo Prism Launcher e faça uma cópia destas pastas de dentro de `minecraft`:
+
+- **`xaero`** — guarda o mapa explorado e seus waypoints, como casas, ginásios e outros pontos marcados.
+- **`.voxy`** — guarda o cache do terreno usado para renderizar à distância. O backup é opcional, pois o Voxy reconstrói o cache conforme você revisita as áreas.
+
+Depois de importar a nova instância, feche o Minecraft e copie as pastas que você guardou para dentro do novo `minecraft`. Confira se seus waypoints apareceram antes de apagar a instância antiga.
+
 ## Importar o modpack da Arca
 
-[Baixar a instância da Arca no Google Drive](https://drive.google.com/file/d/19qaCOXnD_Nc7oBmsOxyxWpnY1-bKCaBm/view?usp=sharing)
+[Baixar a instância da Arca no Google Drive](https://drive.google.com/file/d/1gwSgbIaBpMiYnuHGQQZVyZwaE9Uv0y6x/view?usp=sharing)
 
 Mantenha o arquivo `.zip` intacto para importá-lo no Prism Launcher.
 
